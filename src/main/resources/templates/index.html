@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+body>
+<!-- Background Animation Elements -->
+<div class="blob" style="top: 20%; left: 20%;"></div>
+<div class="blob"
+    style="bottom: 20%; right: 20%; background: linear-gradient(180deg, var(--secondary-color), var(--primary-color)); animation-delay: -5s;">
+</div>
+
+<nav class="navbar">
+    <div class="logo">Portfolio.</div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1 class="gradient-text">Hello, I'm <span class="text-white">Rushi Khairnar</span></h1>
+        <p>A passionate <span class="text-primary">Full-Stack Developer</span> & IT Graduate.</p>
+        <a href="#projects" class="btn">View My Work</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-container">
+        <div class="about-img">
+            <!-- User Image -->
+            <div
+                style="width: 100%; height: 350px; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <img th:src="@{/images/programmer.png}" alt="Programmer Coding"
+                    style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+        <div class="about-text">
+            <h3>Who am I?</h3>
+            <p>
+                Detail-oriented Information Technology graduate with a Post Graduate Diploma in Advanced Computing
+                (PG-DAC).
+                I have proven experience in full-stack development using <strong>Java, Spring Boot, and
+                    ReactJS</strong>,
+                as well as mobile application development with <strong>Flutter</strong>.
+                I am an award-winning project developer with strong problem-solving skills and a passion for learning
+                new programming languages.
+            </p>
+            <div style="margin-top: 1.5rem;">
+                <h4>Education</h4>
+                <ul style="list-style: none; margin-top: 0.5rem; color: #cbd5e1;">
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-graduation-cap"
+                            style="color: var(--primary-color); margin-right: 10px;"></i> <strong>PG-DAC</strong> -
+                        C-DAC ACTS</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-university"
+                            style="color: var(--primary-color); margin-right: 10px;"></i> <strong>BE (IT)</strong> -
+                        Savitribai Phule Pune University (67.43%)</li>
+                </ul>
+            </div>
+            <div style="margin-top: 1.5rem;">
+                <h4>Skills</h4>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1rem;">
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">Spring Boot</span>
+                    <span class="skill-tag">ReactJS</span>
+                    <span class="skill-tag">Flutter</span>
+                    <span class="skill-tag">MySQL</span>
+                    <span class="skill-tag">Hibernate</span>
+                    <span class="skill-tag">HTML5/CSS3</span>
+                    <span class="skill-tag">C++</span>
+                    <span class="skill-tag">C#</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects-grid">
+        <!-- Project Card 1 -->
+        <div class="project-card">
+            <h3>Digi-Panchayat</h3>
+            <p style="font-size: 0.9rem; margin-bottom: 1rem; color: #94a3b8;">Full-Stack Web Application</p>
+            <p>Developed a web-based application for digital local governance managing Water Supply and Property Tax.
+                Built a responsive frontend using ReactJS and a robust backend with Java Spring Boot and MySQL.</p>
+            <ul
+                style="margin-top: 1rem; font-size: 0.85rem; color: #cbd5e1; list-style-type: disc; padding-left: 1.5rem;">
+                <li>Layered Architecture (Controller, Service, Repository)</li>
+                <li>Bill viewing, secure payments, complaint registration</li>
+            </ul>
+            <a href="https://github.com/RushiKhairnar2211/Digi-Panchayat.git" target="_blank"
+                style="color: var(--primary-color); margin-top: 1.5rem; display: inline-block;">View on GitHub <i
+                    class="fab fa-github"></i></a>
+        </div>
+        <!-- Project Card 2 -->
+        <div class="project-card">
+            <h3>Turf Booking System</h3>
+            <p style="font-size: 0.9rem; margin-bottom: 1rem; color: #94a3b8;">Mobile Application</p>
+            <p>Engineered a cross-platform mobile application using Flutter and Firebase for real-time turf slot
+                booking. Designed a multi-role system for customers and turf owners.</p>
+            <ul
+                style="margin-top: 1rem; font-size: 0.85rem; color: #cbd5e1; list-style-type: disc; padding-left: 1.5rem;">
+                <li>Secure authentication & digital scoreboards</li>
+                <li>Real-time availability management</li>
+            </ul>
+            <a href="#" style="color: var(--primary-color); margin-top: 1.5rem; display: inline-block;">Learn More <i
+                    class="fas fa-arrow-right"></i></a>
+        </div>
+        <!-- Extra Card for Other Activities -->
+        <div class="project-card" style="border-color: var(--accent-color);">
+            <h3 style="color: var(--accent-color);">Awards & Extra-curricular</h3>
+            <div style="margin-top: 1rem;">
+                <p style="margin-bottom: 1rem;"><i class="fas fa-trophy" style="color: gold; margin-right: 10px;"></i>
+                    <strong>Winner:</strong> Engineering Project Competition
+                </p>
+                <p><i class="fas fa-music" style="color: var(--secondary-color); margin-right: 10px;"></i> Professional
+                    Tabla Player</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-container">
+        <p>I'm currently open to new opportunities. Feel free to reach out!</p>
+
+        <div style="margin: 2rem 0; text-align: left; display: inline-block;">
+            <p style="margin-bottom: 1rem;"><i class="fas fa-envelope"
+                    style="color: var(--primary-color); margin-right: 10px; width: 20px;"></i>
+                rushikhairnar222003@gmail.com</p>
+            <p style="margin-bottom: 1rem;"><i class="fas fa-phone"
+                    style="color: var(--primary-color); margin-right: 10px; width: 20px;"></i> +91 7843024472</p>
+            <p><i class="fas fa-map-marker-alt"
+                    style="color: var(--primary-color); margin-right: 10px; width: 20px;"></i> Mumbai, India</p>
+        </div>
+
+        <div class="social-links">
+            <a href="https://github.com/RushiKhairnar2211" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/rushi-khairnar-26358725b" target="_blank"><i
+                    class="fab fa-linkedin"></i></a>
+            <a href="mailto:rushikhairnar222003@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+
+        <a href="mailto:rushikhairnar222003@gmail.com" class="btn" style="margin-top: 2rem;">Say Hello</a>
+    </div>
+</section>
+
+<script th:src="@{/js/script.js}"></script>
+</body>
+
+</html>
